@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Quick Notes</h1>
+      <button id="clearAll" title="Clear All">🗑️</button>
+    </header>
+
+    <main id="notesList">
+      <!-- Notes are added here dynamically -->
+    </main>
+
+    <template id="noteTemplate">
+      <div class="note-card">
+        <div class="note-content">
+          <p class="note-text"></p>
+          <a class="note-url" target="_blank">Open Source Page</a>
+          <span class="note-date"></span>
+        </div>
+        <button class="delete-btn" title="Delete">✕</button>
+      </div>
+    </template>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
